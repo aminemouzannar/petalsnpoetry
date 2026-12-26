@@ -107,11 +107,11 @@
       .hero-copy { padding: 48px 7vw 36px; }
       h1 { max-width: 420px; font-size: clamp(48px, 13vw, 72px); }
       .hero-image { min-height: 360px; }
-      .ticker { justify-content: flex-start; }
+      .ticker { min-height: 0; flex-wrap: wrap; justify-content: center; gap: 6px 14px; overflow: visible; padding: 12px 16px; white-space: normal; text-align: center; }
+      .ticker span::after { margin-left: 14px; }
       .section { padding: 50px 6vw; }
       .section-heading { align-items: flex-start; flex-direction: column; gap: 13px; }
       .product-grid { grid-template-columns: 1fr 1fr; gap: 24px 13px; }
-      .product:last-child { display: none; }
       .product-meta { align-items: flex-start; }
       .product-meta h3 { font-size: 16px; }
       .product-order { width: 34px; height: 34px; }
